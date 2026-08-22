@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Brand Color Atmosphere Tokens */
+    --bg-ivory: #FAF7F2;
+    --bg-white: #FFFFFF;
+    --bg-aubergine-dark: #160F1A;
+    --bg-aubergine-surface: #231829;
+    --bg-subtle: #F2ECE4;
+
+    --fg-charcoal: #1C1B1F;
+    --fg-aubergine: #1E1224;
+    --fg-muted: #6E6A75;
+    --fg-subtle: #96909E;
+    --fg-on-dark: #FAF7F2;
+
+    --accent-aubergine: #4A2A54;
+    --accent-aubergine-hover: #381E40;
+    --accent-champagne: #C5A059;
+    --accent-champagne-subtle: #F5EFE0;
+
+    --border-subtle: #E5DFC5;
+    --border-neutral: #E0D9CF;
+    --border-dark: #382840;
+    --border-champagne: #D9BE8B;
+
+    /* Spacing & Motion Tokens */
+    --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-base: 250ms cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-slow: 400ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* HTML & Body Foundations */
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--bg-ivory);
+    color: var(--fg-charcoal);
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Focus Ring Accessibility */
+  :focus-visible {
+    outline: 2px solid var(--accent-aubergine);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* Reduced Motion Override */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Tailwind v4 Custom Theme Variables Mapping */
+@theme {
+  --font-serif: var(--font-serif-display), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-sans-body), "Geist", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-ivory: var(--bg-ivory);
+  --color-aubergine-dark: var(--bg-aubergine-dark);
+  --color-aubergine-surface: var(--bg-aubergine-surface);
+  --color-aubergine: var(--accent-aubergine);
+  --color-aubergine-hover: var(--accent-aubergine-hover);
+  --color-champagne: var(--accent-champagne);
+  --color-champagne-subtle: var(--accent-champagne-subtle);
+
+  --color-fg-charcoal: var(--fg-charcoal);
+  --color-fg-aubergine: var(--fg-aubergine);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+
+  --color-border-subtle: var(--border-neutral);
+  --color-border-dark: var(--border-dark);
+  --color-border-champagne: var(--border-champagne);
+
+  /* Responsive Breakpoint Design System Locks */
+  --breakpoint-sm: 375px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1440px;
+  --breakpoint-2xl: 1920px;
+}
+
+/* Editorial Custom Utility Classes */
+.font-display {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+}
+
+.editorial-tag {
+  font-family: var(--font-sans), sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.champagne-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--accent-champagne) 50%,
+    transparent 100%
+  );
+  opacity: 0.4;
+}
+
+/* Custom Scrollbar for Luxury Aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-ivory);
+}
+::-webkit-scrollbar-thumb {
+  background: #D5CFC7;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--fg-muted);
+}
