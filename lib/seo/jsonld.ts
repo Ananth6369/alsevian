@@ -1,4 +1,5 @@
 import { Article, WatchItem } from "@/types";
+import { ArticleContent } from "@/lib/content/types";
 import { SITE_CONFIG } from "@/lib/constants";
 
 /**
@@ -21,6 +22,54 @@ export function buildWebSiteSchema() {
         url: `${SITE_CONFIG.url}${SITE_CONFIG.publisher.logoUrl}`,
       },
     },
+  };
+}
+
+export function buildEditorialArticleSchema(article: ArticleContent) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    headline: article.title,
+    description: article.description,
+    image: [article.featuredImage.src],
+    datePublished: article.publishedAt,
+    dateModified: article.updatedAt || article.publishedAt,
+    author: [
+      {
+        "@type": "Person",
+        name: article.author.name,
+        jobTitle: article.author.role,
+      },
+    ],
+    publisher: {
+      "@type": "Organization",
+      name: SITE_CONFIG.publisher.name,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_CONFIG.url}${SITE_CONFIG.publisher.logoUrl}`,
+      },
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${SITE_CONFIG.url}/${article.category.slug}/${article.slug}`,
+    },
+  };
+}
+
+export function buildBreadcrumbSchema(
+  items: Array<{ name: string; item: string }>
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((crumb, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: crumb.name,
+      item: crumb.item.startsWith("http")
+        ? crumb.item
+        : `${SITE_CONFIG.url}${crumb.item}`,
+    })),
   };
 }
 

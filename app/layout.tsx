@@ -4,6 +4,7 @@ import "./globals.css";
 import { constructMetadata } from "@/lib/seo/metadata";
 import { buildWebSiteSchema } from "@/lib/seo/jsonld";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { AppShell } from "@/components/layout/AppShell";
 
 // Display Serif Font for Editorial Headings
 const cormorant = Cormorant_Garamond({
@@ -34,10 +35,7 @@ export default function RootLayout({
   const websiteSchema = buildWebSiteSchema();
 
   return (
-    <html
-      lang="en"
-      className={`${cormorant.variable} ${geist.variable}`}
-    >
+    <html lang="en" suppressHydrationWarning className={`${cormorant.variable} ${geist.variable}`}>
       <head>
         <JsonLd data={websiteSchema} />
       </head>
@@ -50,8 +48,8 @@ export default function RootLayout({
           Skip to main content
         </a>
 
-        {/* Root Page Render */}
-        {children}
+        {/* Global Application Shell Wrapping All Pages */}
+        <AppShell>{children}</AppShell>
       </body>
     </html>
   );

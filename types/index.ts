@@ -54,7 +54,7 @@ export interface WatchItem {
   category: WatchCategory;
   priceMSRP: {
     amount: number;
-    currency: "USD" | "EUR" | "GBP" | "CHF";
+    currency: "USD" | "EUR" | "GBP" | "CHF" | "JPY" | "INR";
   };
   specs: WatchSpec;
   summary: string;

@@ -18,8 +18,8 @@ export const SITE_CONFIG: SiteConfig = {
 };
 
 export const MAIN_NAVIGATION: NavItem[] = [
+  { label: "Explore Luxury", href: "/luxury" },
   { label: "Guides & Research", href: "/guides" },
-  { label: "Buying Guides", href: "/buying-guides" },
   { label: "Comparisons", href: "/comparisons" },
   { label: "Brands", href: "/brands" },
   { label: "Luxury Watches", href: "/watches" },
@@ -27,10 +27,10 @@ export const MAIN_NAVIGATION: NavItem[] = [
 
 export const FOOTER_NAVIGATION = {
   editorial: [
+    { label: "Luxury Platform", href: "/luxury" },
     { label: "Watch Guides", href: "/guides" },
-    { label: "Buying Guides", href: "/buying-guides" },
-    { label: "Horological Insights", href: "/insights" },
     { label: "Comparisons", href: "/comparisons" },
+    { label: "Education & Mechanics", href: "/education" },
   ],
   brands: [
     { label: "Rolex", href: "/brands/rolex" },
@@ -41,6 +41,7 @@ export const FOOTER_NAVIGATION = {
     { label: "Omega", href: "/brands/omega" },
   ],
   company: [
+    { label: "Research Methodology", href: "/about/editorial-methodology" },
     { label: "Editorial Standards", href: "/editorial-standards" },
     { label: "About Alsevian", href: "/about" },
     { label: "Affiliate Disclosure", href: "/affiliate-disclosure" },
