@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Geist } from "next/font/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 import { constructMetadata } from "@/lib/seo/metadata";
 import { buildWebSiteSchema } from "@/lib/seo/jsonld";
@@ -54,6 +55,7 @@ export default function RootLayout({
         {/* Global Application Shell Wrapping All Pages */}
         <AppShell>{children}</AppShell>
       </body>
+      <GoogleAnalytics gaId="G-TTFMPKSB1" />
     </html>
   );
 }
