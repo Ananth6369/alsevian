@@ -20,6 +20,7 @@ import { Breadcrumbs } from "@/components/editorial/Breadcrumbs";
 import { Surface } from "@/components/ui/Surface";
 import { WatchCard } from "@/components/watch/WatchCard";
 import { ArticleCard } from "@/components/editorial/ArticleCard";
+import { SITE_CONFIG } from "@/lib/constants";
 
 interface DynamicBrandPageProps {
   params: Promise<{
@@ -47,7 +48,7 @@ export async function generateMetadata({ params }: DynamicBrandPageProps): Promi
   return constructMetadata({
     title: brand.seo.title,
     description: brand.seo.description,
-    canonicalUrl: `https://alsevian.com/brands/${brand.slug}`,
+    canonicalUrl: `${SITE_CONFIG.url}/brands/${brand.slug}`,
   });
 }
 

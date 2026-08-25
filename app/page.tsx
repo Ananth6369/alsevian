@@ -12,9 +12,9 @@ import { BrandDiscovery } from "@/components/home/BrandDiscovery";
 import { EditorialCTA } from "@/components/home/EditorialCTA";
 
 export const metadata = constructMetadata({
-  title: "Alsevian — Discover, Compare & Understand Fine Timepieces",
+  title: "Alsevian — Luxury Watches, Guides & Thoughtful Buying Advice",
   description:
-    "Alsevian is an independent horological publication helping readers discover, research, and compare luxury timepieces through thoughtful buying guides, mechanical analysis, and editorial stories.",
+    "Alsevian is an independent luxury editorial publication helping readers discover, understand and compare watches, fashion, accessories and thoughtfully selected luxury products.",
 });
 
 export default function AlsevianHomepage() {

@@ -13,6 +13,7 @@ import { CommercialProductCard } from "@/components/commerce/CommercialProductCa
 import { ProductFactSheet } from "@/components/research/ProductFactSheet";
 import { BuyerProfileCard } from "@/components/research/BuyerProfileCard";
 import { SAMPLE_BUYER_PROFILES } from "@/lib/research/data";
+import { SITE_CONFIG } from "@/lib/constants";
 
 interface ProductPageProps {
   params: Promise<{
@@ -40,7 +41,7 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   return constructMetadata({
     title: product.seo.title,
     description: product.seo.description,
-    canonicalUrl: `https://alsevian.com/watches/product/${product.slug}`,
+    canonicalUrl: `${SITE_CONFIG.url}/watches/product/${product.slug}`,
   });
 }
 

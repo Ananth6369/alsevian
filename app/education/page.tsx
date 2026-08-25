@@ -11,7 +11,7 @@ import { ArticleCard } from "@/components/editorial/ArticleCard";
 import { EmptyState } from "@/components/editorial/EmptyState";
 
 export const metadata = constructMetadata({
-  title: "Horological Education & Technical Research — Alsevian",
+  title: "Luxury & Horology Education — Alsevian",
   description:
     "Clear technical explanations of mechanical movements, complications, escapements, and finishing standards.",
 });

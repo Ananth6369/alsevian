@@ -9,7 +9,7 @@ import { Breadcrumbs } from "@/components/editorial/Breadcrumbs";
 import { LuxuryCategoryGrid } from "@/components/luxury/LuxuryCategoryGrid";
 
 export const metadata = constructMetadata({
-  title: "The World of Alsevian — Multi-Category Luxury Discovery",
+  title: "Luxury Discovery Hub — Alsevian",
   description:
     "Thoughtful guidance and independent research across luxury horology, tailoring, leather goods, high jewelry, and travel.",
 });

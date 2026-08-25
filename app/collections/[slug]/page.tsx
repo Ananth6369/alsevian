@@ -17,6 +17,7 @@ import { DisplayHeading, EditorialSubhead } from "@/components/ui/Typography";
 import { Badge } from "@/components/ui/Badge";
 import { Breadcrumbs } from "@/components/editorial/Breadcrumbs";
 import { WatchCard } from "@/components/watch/WatchCard";
+import { SITE_CONFIG } from "@/lib/constants";
 
 interface DynamicCollectionPageProps {
   params: Promise<{
@@ -44,7 +45,7 @@ export async function generateMetadata({ params }: DynamicCollectionPageProps): 
   return constructMetadata({
     title: collection.seo.title,
     description: collection.seo.description,
-    canonicalUrl: `https://alsevian.com/collections/${collection.slug}`,
+    canonicalUrl: `${SITE_CONFIG.url}/collections/${collection.slug}`,
   });
 }
 

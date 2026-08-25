@@ -15,7 +15,7 @@ import { ProductGrid } from "@/components/commerce/ProductGrid";
 import { HOMEPAGE_DATA } from "@/lib/content/homepage";
 
 export const metadata = constructMetadata({
-  title: "Luxury Watch Index & Editorial Reference — Alsevian",
+  title: "Watches — Alsevian",
   description:
     "Explore luxury horological timepieces, movement specifications, reference profiles, and comparative research.",
 });

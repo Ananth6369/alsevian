@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/layout/Section";
 import { ArticleReadingLayout } from "@/components/editorial/ArticleReadingLayout";
+import { SITE_CONFIG } from "@/lib/constants";
 
 interface DynamicSlugPageProps {
   params: Promise<{
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: DynamicSlugPageProps): Promis
   return constructMetadata({
     title: article.seo.title,
     description: article.seo.description,
-    canonicalUrl: article.seo.canonicalUrl || `https://alsevian.com/editorial/${article.slug}`,
+    canonicalUrl: article.seo.canonicalUrl || `${SITE_CONFIG.url}/editorial/${article.slug}`,
     ogImage: article.featuredImage.src,
     ogType: "article",
     publishedTime: article.publishedAt,

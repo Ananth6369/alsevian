@@ -2,10 +2,10 @@ import { NavItem, SiteConfig } from "@/types";
 
 export const SITE_CONFIG: SiteConfig = {
   name: "Alsevian",
-  tagline: "The Art & Intelligence of Luxury Horology",
+  tagline: "Independent Luxury Editorial & Horology Research",
   description:
-    "A refined digital publication and discovery platform dedicated to fine timepieces, editorial watch research, horological insights, and objective comparative analysis.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://alsevian.com",
+    "Alsevian is an independent luxury editorial publication helping readers discover, understand and compare watches, fashion, accessories and thoughtfully selected luxury products.",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://alsevian-3lsp.vercel.app",
   ogImage: "/images/og-default.jpg",
   publisher: {
     name: "Alsevian Editorial Media",

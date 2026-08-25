@@ -16,7 +16,7 @@ import { WatchComparisonSelector } from "@/components/comparison/WatchComparison
 import { MethodologyCallout } from "@/components/comparison/MethodologyCallout";
 
 export const metadata = constructMetadata({
-  title: "Horological Comparisons & Reference Analysis — Alsevian",
+  title: "Watch Comparisons — Alsevian",
   description:
     "Side-by-side analytical comparisons evaluating movement specs, case finishing, and wearing ergonomics.",
 });

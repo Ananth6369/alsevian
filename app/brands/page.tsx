@@ -13,7 +13,7 @@ import { BrandDiscovery } from "@/components/home/BrandDiscovery";
 import { HOMEPAGE_DATA } from "@/lib/content/homepage";
 
 export const metadata = constructMetadata({
-  title: "Watch Brand Guides & Manufacture Histories — Alsevian",
+  title: "Luxury Watch Brands — Alsevian",
   description:
     "Histories, manufacture capabilities, and landmark collections of premier watchmaking houses.",
 });

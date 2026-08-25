@@ -22,6 +22,7 @@ import { BuyerProfileCard } from "@/components/research/BuyerProfileCard";
 import { ProductGrid } from "@/components/commerce/ProductGrid";
 import { Surface } from "@/components/ui/Surface";
 import { SAMPLE_BUYER_PROFILES } from "@/lib/research/data";
+import { SITE_CONFIG } from "@/lib/constants";
 
 interface ProductRouteProps {
   params: Promise<{
@@ -53,7 +54,7 @@ export async function generateMetadata({ params }: ProductRouteProps): Promise<M
   return constructMetadata({
     title: product.seo.title,
     description: product.seo.description,
-    canonicalUrl: `https://alsevian.com/watches/${brandSlug}/${product.slug}`,
+    canonicalUrl: `${SITE_CONFIG.url}/watches/${brandSlug}/${product.slug}`,
   });
 }
 

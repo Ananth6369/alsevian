@@ -26,6 +26,7 @@ import { WatchComparisonSelector } from "@/components/comparison/WatchComparison
 import { EditorialContinuationCTA } from "@/components/editorial/EditorialContinuationCTA";
 import { ArticleCard } from "@/components/editorial/ArticleCard";
 import { DisplayHeading, Label } from "@/components/ui/Typography";
+import { SITE_CONFIG } from "@/lib/constants";
 
 interface DynamicComparisonPageProps {
   params: Promise<{
@@ -53,7 +54,7 @@ export async function generateMetadata({ params }: DynamicComparisonPageProps): 
   return constructMetadata({
     title: comp.seo.title,
     description: comp.seo.description,
-    canonicalUrl: `https://alsevian.com/comparisons/${comp.slug}`,
+    canonicalUrl: `${SITE_CONFIG.url}/comparisons/${comp.slug}`,
   });
 }
 

@@ -12,7 +12,7 @@ import { Surface } from "@/components/ui/Surface";
 import { ArticleCard } from "@/components/editorial/ArticleCard";
 
 export const metadata = constructMetadata({
-  title: "Watch Buying Guides & Buyer Intelligence — Alsevian",
+  title: "Watch & Luxury Buying Guides — Alsevian",
   description:
     "Objective research and structured buying guides for fine mechanical timepieces, movements, and case ergonomics.",
 });

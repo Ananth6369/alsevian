@@ -19,6 +19,7 @@ import { WatchCard } from "@/components/watch/WatchCard";
 import { ArticleCard } from "@/components/editorial/ArticleCard";
 import { ExploreWatches } from "@/components/home/ExploreWatches";
 import { HOMEPAGE_DATA } from "@/lib/content/homepage";
+import { SITE_CONFIG } from "@/lib/constants";
 
 interface CategoryPageProps {
   params: Promise<{
@@ -46,7 +47,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
   return constructMetadata({
     title: category.seo.title,
     description: category.seo.description,
-    canonicalUrl: `https://alsevian.com/luxury/${category.slug}`,
+    canonicalUrl: `${SITE_CONFIG.url}/luxury/${category.slug}`,
     noIndex: category.status === "coming_soon", // Prevent aggressive indexing of coming soon previews
   });
 }

@@ -19,6 +19,7 @@ import { WatchSpecifications } from "@/components/watch/WatchSpecifications";
 import { WatchEditorialSection } from "@/components/watch/WatchEditorialSection";
 import { WatchCard } from "@/components/watch/WatchCard";
 import { DisplayHeading, Label } from "@/components/ui/Typography";
+import { SITE_CONFIG } from "@/lib/constants";
 
 interface DynamicWatchPageProps {
   params: Promise<{
@@ -43,12 +44,10 @@ export async function generateMetadata({ params }: DynamicWatchPageProps): Promi
     });
   }
 
-  const brand = getBrandById(watch.brandId);
-
   return constructMetadata({
     title: watch.seo.title,
     description: watch.seo.description,
-    canonicalUrl: `https://alsevian.com/watches/${watch.slug}`,
+    canonicalUrl: `${SITE_CONFIG.url}/watches/${watch.slug}`,
     ogImage: watch.images[0]?.src,
     ogType: "product",
   });

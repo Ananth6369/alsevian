@@ -7,8 +7,9 @@ import { Surface } from "@/components/ui/Surface";
 import { constructMetadata } from "@/lib/seo/metadata";
 
 export const metadata = constructMetadata({
-  title: "About Alsevian — Editorial Standards & Philosophy",
-  description: "Learn about Alsevian's independent horological publishing philosophy.",
+  title: "About Alsevian — Independent Luxury Publication",
+  description:
+    "Learn about Alsevian's independent publishing philosophy, editorial standards, and commitment to objective research across fine luxury products.",
 });
 
 export default function AboutPlaceholderPage() {
@@ -21,14 +22,14 @@ export default function AboutPlaceholderPage() {
             About Alsevian
           </DisplayHeading>
           <EditorialSubhead>
-            An independent horological publication committed to editorial integrity, deep mechanical research, and calm visual presentation.
+            An independent luxury editorial publication committed to editorial integrity, deep mechanical research, and calm visual presentation.
           </EditorialSubhead>
           <Surface variant="white" className="p-8 space-y-4">
             <h2 className="font-serif text-xl font-medium text-[var(--fg-aubergine)]">
               Editorial Integrity & Vision
             </h2>
             <BodyText size="base">
-              Alsevian was created to provide collectors and enthusiasts with a calm, objective, and deeply researched platform for exploring fine timepieces. We prioritize whitespace, typography, and mathematical clarity over sensationalism.
+              Alsevian was created to provide readers with a calm, objective, and deeply researched platform for discovering fine timepieces and luxury products. We prioritize whitespace, typography, and mathematical clarity over sensationalism.
             </BodyText>
           </Surface>
         </div>

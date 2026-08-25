@@ -11,7 +11,7 @@ import { ArticleCard } from "@/components/editorial/ArticleCard";
 import { EmptyState } from "@/components/editorial/EmptyState";
 
 export const metadata = constructMetadata({
-  title: "Editorial Stories & Horological Research — Alsevian",
+  title: "Editorial — Alsevian",
   description:
     "In-depth horological research, design architecture essays, and historical spotlight features.",
 });

@@ -20,6 +20,7 @@ import { DecisionTable } from "@/components/editorial/DecisionTable";
 import { GuideFAQ } from "@/components/editorial/GuideFAQ";
 import { ArticleReadingLayout } from "@/components/editorial/ArticleReadingLayout";
 import { AffiliateDisclosureNotice } from "@/components/commerce/AffiliateDisclosureNotice";
+import { SITE_CONFIG } from "@/lib/constants";
 
 interface GuidePageProps {
   params: Promise<{
@@ -45,7 +46,7 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
   return constructMetadata({
     title,
     description,
-    canonicalUrl: `https://alsevian.com/guides/${slug}`,
+    canonicalUrl: `${SITE_CONFIG.url}/guides/${slug}`,
   });
 }
 
