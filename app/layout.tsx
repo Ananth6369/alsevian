@@ -55,7 +55,7 @@ export default function RootLayout({
         {/* Global Application Shell Wrapping All Pages */}
         <AppShell>{children}</AppShell>
       </body>
-      <GoogleAnalytics gaId="G-TTFMPKSB1" />
+      <GoogleAnalytics gaId="G-4QEFEHYZLE" />
     </html>
   );
 }
