@@ -15,7 +15,9 @@ export function constructMetadata({
   publishedTime,
   authors,
   noIndex = false,
-  verification,
+  verification = {
+    google: "9JYehPx1-4EesJEe5pKZSE2GsPAOrgtVJGmc0zrAfWY",
+  },
 }: SEOProps): Metadata {
   const metaTitle = title.includes(SITE_CONFIG.name)
     ? title
