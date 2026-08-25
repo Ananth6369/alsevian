@@ -110,6 +110,12 @@ export interface SEOProps {
   publishedTime?: string;
   authors?: string[];
   noIndex?: boolean;
+  verification?: {
+    google?: string;
+    yandex?: string;
+    yahoo?: string;
+    other?: Record<string, string | number | (string | number)[]>;
+  };
 }
 
 // Layout & Navigation Architecture

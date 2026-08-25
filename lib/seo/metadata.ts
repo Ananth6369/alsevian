@@ -15,6 +15,7 @@ export function constructMetadata({
   publishedTime,
   authors,
   noIndex = false,
+  verification,
 }: SEOProps): Metadata {
   const metaTitle = title.includes(SITE_CONFIG.name)
     ? title
@@ -30,6 +31,7 @@ export function constructMetadata({
     alternates: {
       canonical: url,
     },
+    verification,
     openGraph: {
       title: metaTitle,
       description: metaDescription,

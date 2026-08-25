@@ -25,6 +25,9 @@ export const metadata: Metadata = constructMetadata({
   title: "Alsevian — Premium Watch Discovery & Editorial Horology",
   description:
     "A sophisticated digital publication for fine timepieces, editorial watch research, buying guides, and objective comparative analysis.",
+  verification: {
+    google: "9JYehPx1-4EesJEe5pKZSE2GsPAOrgtVJGmc0zrAfWY",
+  },
 });
 
 export default function RootLayout({
